@@ -1,0 +1,15 @@
+{
+  "name": "auto-archive-tabs",
+  "version": "1.0.0",
+  "description": "Automatically closes tabs that haven't been accessed in 24 hours",
+  "scripts": {
+    "start": "web-ext run",
+    "build": "web-ext build",
+    "lint": "web-ext lint"
+  },
+  "devDependencies": {
+    "web-ext": "^8.3.0"
+  },
+  "keywords": ["firefox", "extension", "tabs"],
+  "license": "MIT"
+}
